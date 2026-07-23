@@ -4,6 +4,7 @@
 
 [![CV](https://img.shields.io/badge/CV-View_my_CV-111827?style=for-the-badge&logo=readme&logoColor=white)](./Omar-Tayb-CV.pdf)
 [![Projects](https://img.shields.io/badge/Projects-Explore_my_work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tayb0mar?tab=repositories)
+[![HackerRank](https://img.shields.io/badge/HackerRank-View_my_profile-2563EB?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/taybomar07)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taybomar07@gmail.com)
 
 </div>
