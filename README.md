@@ -1,98 +1,90 @@
 <div align="center">
 
-# Hey, I'm Omar 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,100:2563eb&text=Omar%20Tayb&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Building%20software,%20AI%20tools%20and%20things%20with%20wires&descAlignY=57&descSize=16&animation=fadeIn" alt="Omar Tayb banner" />
 
-### Computer Science student • Software builder • Arduino enthusiast
 
-**I build software, connect suspicious amounts of wires, and occasionally convince everything to work.**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-
-[![CV](https://img.shields.io/badge/CV-View_my_CV-111111?style=for-the-badge&logo=readme&logoColor=white)](./Omar-Tayb-CV.pdf)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Currently_compiling...-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
 </div>
 
----
+👋 About me
 
-## About Me
+I'm a Business Information Systems student interested in software development, artificial intelligence and projects that turn ideas into useful tools.
 
-I'm a Computer Science student interested in building projects that connect **software, electronics, and real-world problem solving**.
+🤖 Currently building StudyAI, an AI-powered study assistant
 
-- 🔭 Currently building **[AegisLab](https://github.com/Tayb0mar/AegisLab)**
-- ⚡ Exploring **Arduino systems, Python dashboards, and sensor data**
-- 🧠 Learning by building things slightly more complicated than necessary
-- 🐛 My code works. I simply haven't discovered under which conditions yet.
+🔌 Also developing AegisLab, an Arduino environmental monitoring system
 
----
+🎯 Planning to continue studying Computing, Data Science and Artificial Intelligence
 
-## Languages I Speak to Computers In
+🌍 Italian native with C1 English
+
+🐛 Debugging strategy: stare at the code until it confesses
+
+🧰 Tech stack
+
+I build with
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,py,js,php,html,css,mysql&perline=7)](https://skillicons.dev)
+
 
 </div>
 
-## Tools I Argue With Regularly
+Currently exploring further
 
 <div align="center">
 
-[![My Tools](https://skillicons.dev/icons?i=arduino,git,github,vscode&perline=4)](https://skillicons.dev)
+
 
 </div>
 
----
+🚀 Featured projects
 
-## Featured Project
+🤖 StudyAI — AI-Powered Study Assistant
 
-### 🛡️ [AegisLab](https://github.com/Tayb0mar/AegisLab)
+A full-stack study platform designed to transform uploaded notes and PDFs into summaries, quizzes and targeted revision materials.
 
-An environmental monitoring system that combines **Arduino hardware, sensors, serial communication, and a Python dashboard**.
+React and Vite frontend
 
-The goal is to collect live environmental data, display it clearly, and trigger useful alerts — because apparently checking whether a room is too warm manually was not technical enough.
+Node.js and Express backend
 
-**Planned features:**
+Google Gemini API integration
 
-- Temperature and humidity monitoring
-- Light-level detection
-- Motion detection
-- LCD status display
-- LED and buzzer alerts
-- Structured serial data
-- Python dashboard and data visualisation
+File upload and PDF text extraction
 
-`Arduino` `C++` `Python` `Sensors` `Serial Communication`
+Adaptive revision based on weaker areas
 
----
+JavaScript React Vite Node.js Express Gemini API REST APIs
 
-## What I'm Working On
+<br>
 
-```text
-AegisLab                ███████░░░  Building
-Portfolio               ██░░░░░░░░  Loading
-Becoming bug-free       ░░░░░░░░░░  Research inconclusive
-```
+🛡️ AegisLab — Environmental Monitoring System
 
----
+An in-progress Arduino project that combines sensors, structured serial data and a Python dashboard to monitor environmental conditions.
 
-## GitHub Activity
+Temperature and humidity monitoring
 
-<div align="center">
+Light and motion detection
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tayb0mar&show_icons=true&hide_border=true&theme=transparent" alt="Omar's GitHub statistics" />
+LCD, LED and buzzer feedback
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tayb0mar&layout=compact&hide_border=true&theme=transparent" alt="Omar's most used languages" />
+JSON-formatted serial data
 
-</div>
+Python dashboard and data visualisation
 
----
+Arduino C++ Python Sensors Serial Communication
+
+📍 Current status
+
+StudyAI                 ████████░░  In development
+AegisLab                █████░░░░░  Building
+Portfolio               ██░░░░░░░░  Eventually...
+Bug-free code           ░░░░░░░░░░  Research inconclusive
 
 <div align="center">
 
-### Thanks for visiting.
+Thanks for stopping by 👋
 
-**Please ignore any commit messages written after midnight.**
+Building one project, one commit and one mysterious error at a time.
 
 </div>
