@@ -7,7 +7,9 @@
 **I build software, connect suspicious amounts of wires, and occasionally convince everything to work.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
 [![CV](https://img.shields.io/badge/CV-View_my_CV-111111?style=for-the-badge&logo=readme&logoColor=white)](./Omar-Tayb-CV.pdf)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Currently_compiling...-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
 </div>
