@@ -30,7 +30,7 @@ I mainly learn by building projects, testing ideas and figuring things out when 
 
 <div align="center">
 
-[![Main technologies](https://skillicons.dev/icons?i=js,ts,react,vite,nodejs,express,html,css,php,mysql,cpp,git,github,vscode\&perline=7)](https://skillicons.dev)
+[![Main technologies](https://skillicons.dev/icons?i=js,html,css,php,mysql,cpp,git,github,vscode\&perline=7)](https://skillicons.dev)
 
 </div>
 
