@@ -15,7 +15,7 @@ I come from a strong Business Information Systems background.
 
 I mainly learn by building projects, testing ideas and figuring things out when they inevitably break.
 
-* - ⚖️ Currently building **deterministic RL environments** for multi-country European VAT & e-invoicing (`IT / DE / UK`) and post-training open-weight LLMs
+* ⚖️ Currently building **deterministic RL environments** for multi-country European VAT & e-invoicing (`IT / DE / UK`) and post-training open-weight LLMs
 * 🔌 Developing **[AegisLab](https://github.com/Tayb0mar/AegisLab)**, an Arduino environmental monitoring system
 * 🎯 Interested in **Computing, Data Science and Artificial Intelligence**
 * 🌍 Italian native with **C1 English**
