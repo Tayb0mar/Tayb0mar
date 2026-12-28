@@ -44,17 +44,26 @@ I mainly learn by building projects, testing ideas and figuring things out when 
 ---
 
 ## 🚀 Featured projects
-### ⚖️ Multi-Country EU VAT & E-Invoicing RL Environment (Stealth / Commercial)
+### ⚖️ Multi-Country EU VAT & E-Invoicing RL Environment (Commercial / Evaluation Pack)
 
-A deterministic reinforcement learning environment and verifiable benchmark covering **430+ structured accountancy tasks** across **Italy (`FatturaPA / SDI`)**, **Germany (`XRechnung / UStG`)**, and the **UK (`MTD VAT`)**.
+A deterministic reinforcement learning environment and verifiable benchmark covering **430 structured accountancy task templates** and **5,000 deterministic variants** across **Italy (FatturaPA / SDI)**, **Germany (XRechnung / ZUGFeRD / UStG)**, and the **UK (VAT returns / CIS / construction reverse charge)**.
 
-- Strictly deterministic financial arithmetic (`Decimal`-only state & reward verification, zero floating-point drift)
-- Multi-step tool-use ledger simulation (`world.py`, `tools.py`, `scorer.py`, `validate.py`)
-- Covers domestic, intra-EU B2B reverse charge, non-EU import/export, and XML/ledger error recovery
-- Trained **Qwen 3.5 9B** from **~X% → Y%+** on a held-out evaluation split (`100` unseen templates)
-- Clean-room built under **MIT / Apache 2.0** open-weight provenance *(Demo repo & benchmark logs available on request)*
+- **430 canonical templates**: IT 142 / DE 144 / UK 144; 52 Easy / 274 Medium / 104 Hard
+- **5,000 deterministic variants**, template-level splits: train **3,880** (338 templates) / val **560** (46) / test **560** (46)
+- **Locked evaluation bank**: **92 distinct never-trained templates / 1,120 variants** (`val_dev`: 46 / 560; `test_hidden`: 46 / 560) with SHA-256 manifest and train-disjointness verification
+- **4,930 deterministic checks** (1,477 requirements + 3,453 guards); **52 XML tasks** with original FatturaPA / XRechnung / ZUGFeRD builders + validators
+- Strictly deterministic `Decimal`-only state and reward verification; zero floating-point drift; stateful tool/ledger simulation (`vat_world.py`, `vat_tools.py`, `vat_scorer.py`, `vat_validate.py`) and strict guards (guard violation → score 0.0)
+- Covers domestic, intra-EU B2B reverse charge, non-EU import/export, VAT returns, ledger/payment entries, and XML/ledger error recovery
+- Trained **Qwen/Qwen3.5-9B** for **25 GRPO steps** (full fine-tune, 128 rollouts/step):
+  - Locked hidden test (560 unseen variants): pass@1 **70.9% → 79.3%** (**+8.4 pp**); mean score **78.4% → 84.6%**
+  - Locked dev (560 variants): pass@1 **81.3% → 88.9%** (**+7.7 pp**); mean **86.6% → 91.7%**
+  - Combined 1,120 locked variants: pass@1 **76.1% → 84.1%** (**+8.0 pp**)
+  - n=1 deterministic evaluation, temperature 0; 0 errors on trained eval
+- Clean-room provenance: **MIT** license for code / task data / docs / locked eval bank; fine-tuned checkpoint under **Apache-2.0** (derived from Qwen/Qwen3.5-9B; upstream notices retained)
+- **Zero-friction demo package** (`python demo.py`, stdlib-only, offline, no API key or GPU) and benchmark logs available on request: **taybomar@outlook.com**
+- Synthetic benchmark/training asset — **not** tax advice, tax-filing software, or formally accountant-certified; rule snapshot 2026-12-27; see limitations report for caveats (n=1, DE hidden guard regression, training no-signal discards)
 
-`Python` `Gymnasium` `Reinforcement Learning` `GRPO` `Qwen 3.5` `Decimal` `XML`
+`Python` `Reinforcement Learning` `GRPO` `Qwen 3.5` `Decimal` `XML` `FatturaPA` `XRechnung` `ZUGFeRD` `VAT` `Accounting Automation`
 
 <br>
 
