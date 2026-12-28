@@ -10,16 +10,16 @@
 </div>
 
 ## 👋 About me
-I'm an **Artificial Intelligence student based in Austria**, interested in software development, artificial intelligence and electronics.
-I come from a strong Business Information Systems background.
+
+I'm an **Artificial Intelligence student based in Austria**, interested in software development, artificial intelligence and electronics. I come from a strong Business Information Systems background.
 
 I mainly learn by building projects, testing ideas and figuring things out when they inevitably break.
 
-* ⚖️ Currently building **deterministic RL environments** for multi-country European VAT & e-invoicing (`IT / DE / UK`) and post-training open-weight LLMs
-* 🔌 Developing **[AegisLab](https://github.com/Tayb0mar/AegisLab)**, an Arduino environmental monitoring system
-* 🎯 Interested in **Computing, Data Science and Artificial Intelligence**
-* 🌍 Italian native with **C1 English**
-* 🐛 Debugging strategy: stare at the code until it confesses
+- ⚖️ Currently building **deterministic RL environments** for multi-country European VAT & e-invoicing (`IT / DE / UK`) and post-training open-weight LLMs
+- 🔌 Developing **[AegisLab](https://github.com/Tayb0mar/AegisLab)**, an Arduino environmental monitoring system
+- 🎯 Interested in **Computing, Data Science and Artificial Intelligence**
+- 🌍 Italian native with **C1 English**
+- 🐛 Debugging strategy: stare at the code until it confesses
 
 ---
 
@@ -29,7 +29,7 @@ I mainly learn by building projects, testing ideas and figuring things out when 
 
 <div align="center">
 
-[![Main technologies](https://skillicons.dev/icons?i=js,html,css,php,mysql,cpp,git,github,vscode\&perline=7)](https://skillicons.dev)
+[![Main technologies](https://skillicons.dev/icons?i=js,html,css,php,mysql,cpp,git,github,vscode&perline=7)](https://skillicons.dev)
 
 </div>
 
@@ -37,16 +37,19 @@ I mainly learn by building projects, testing ideas and figuring things out when 
 
 <div align="center">
 
-[![Learning technologies](https://skillicons.dev/icons?i=py,c,arduino\&perline=3)](https://skillicons.dev)
+[![Learning technologies](https://skillicons.dev/icons?i=py,c,arduino&perline=3)](https://skillicons.dev)
 
 </div>
 
 ---
 
 ## 🚀 Featured projects
-### ⚖️ Multi-Country EU VAT & E-Invoicing RL Environment (Commercial / Evaluation Pack)
+
+### ⚖️ [Multi-Country EU VAT & E-Invoicing RL Environment](https://github.com/Tayb0mar/vat-eu-rl-eval-demo) *(Commercial / Evaluation Pack)*
 
 A deterministic reinforcement learning environment and verifiable benchmark covering **430 structured accountancy task templates** and **5,000 deterministic variants** across **Italy (FatturaPA / SDI)**, **Germany (XRechnung / ZUGFeRD / UStG)**, and the **UK (VAT returns / CIS / construction reverse charge)**.
+
+[![Demo repo](https://img.shields.io/badge/GitHub-vat--eu--rl--eval--demo-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tayb0mar/vat-eu-rl-eval-demo)
 
 - **430 canonical templates**: IT 142 / DE 144 / UK 144; 52 Easy / 274 Medium / 104 Hard
 - **5,000 deterministic variants**, template-level splits: train **3,880** (338 templates) / val **560** (46) / test **560** (46)
@@ -60,12 +63,13 @@ A deterministic reinforcement learning environment and verifiable benchmark cove
   - Combined 1,120 locked variants: pass@1 **76.1% → 84.1%** (**+8.0 pp**)
   - n=1 deterministic evaluation, temperature 0; 0 errors on trained eval
 - Clean-room provenance: **MIT** license for code / task data / docs / locked eval bank; fine-tuned checkpoint under **Apache-2.0** (derived from Qwen/Qwen3.5-9B; upstream notices retained)
-- **Zero-friction demo package** (`python demo.py`, stdlib-only, offline, no API key or GPU) and benchmark logs available on request: **taybomar@outlook.com**
+- **Zero-friction demo repo**: [vat-eu-rl-eval-demo](https://github.com/Tayb0mar/vat-eu-rl-eval-demo) — `python demo.py`, stdlib-only, offline, no API key or GPU
+- Full locked eval bank, complete 430/5,000 dataset, raw reports and trained checkpoint available privately on request: **taybomar@outlook.com**
 - Synthetic benchmark/training asset — **not** tax advice, tax-filing software, or formally accountant-certified; rule snapshot 2026-12-27; see limitations report for caveats (n=1, DE hidden guard regression, training no-signal discards)
 
 `Python` `Reinforcement Learning` `GRPO` `Qwen 3.5` `Decimal` `XML` `FatturaPA` `XRechnung` `ZUGFeRD` `VAT` `Accounting Automation`
 
-<br>
+---
 
 ### 📦 [ReproBox — Flight Recorder for Software Bugs](https://github.com/Tayb0mar/ReproBox)
 
@@ -73,41 +77,41 @@ A local-first debugging tool that records the context surrounding a software fai
 
 Instead of trying to recreate a bug from memory, ReproBox captures useful evidence such as terminal output, Git state, commands and dependency information when the failure happens.
 
-* Records commands and terminal output through a rolling buffer
-* Captures incidents through the CLI, dashboard or Arduino controls
-* Creates portable and checksummed `.rbx` Bug Capsules
-* Generates failure fingerprints using Bug DNA
-* Calculates a transparent Reproduction Score
-* Supports controlled replay and GitHub issue drafts
-* Redacts sensitive information before storing or analysing evidence
+- Records commands and terminal output through a rolling buffer
+- Captures incidents through the CLI, dashboard or Arduino controls
+- Creates portable and checksummed `.rbx` Bug Capsules
+- Generates failure fingerprints using Bug DNA
+- Calculates a transparent Reproduction Score
+- Supports controlled replay and GitHub issue drafts
+- Redacts sensitive information before storing or analysing evidence
 
 `TypeScript` `Node.js` `Express` `React` `Vite` `Python` `FastAPI` `SQLite` `Arduino` `C++`
 
-<br>
+---
 
 ### 🤖 [StudyAI — Study Assistant](https://github.com/Tayb0mar/StudyAiProject)
 
 A full-stack study platform that turns uploaded notes and PDFs into summaries, quizzes and revision materials.
 
-* React and Vite frontend
-* Node.js and Express backend
-* Google Gemini API integration
-* File upload and PDF text extraction
-* Revision based on weaker areas
+- React and Vite frontend
+- Node.js and Express backend
+- Google Gemini API integration
+- File upload and PDF text extraction
+- Revision based on weaker areas
 
 `JavaScript` `React` `Vite` `Node.js` `Express` `Gemini API` `REST APIs`
 
-<br>
+---
 
 ### 🛡️ [AegisLab — Environmental Monitoring System](https://github.com/Tayb0mar/AegisLab)
 
 An Arduino project that collects environmental readings and sends structured data to a Python dashboard.
 
-* Temperature and humidity monitoring
-* Light and motion detection
-* LCD, LED and buzzer feedback
-* JSON-formatted serial data
-* Python dashboard and data visualisation
+- Temperature and humidity monitoring
+- Light and motion detection
+- LCD, LED and buzzer feedback
+- JSON-formatted serial data
+- Python dashboard and data visualisation
 
 `Arduino` `C++` `Python` `FastAPI` `MySQL` `Sensors` `Serial Communication`
 
@@ -116,18 +120,8 @@ An Arduino project that collects environmental readings and sends structured dat
 ## 📍 Current status
 
 ```text
+VAT RL Env / Eval Pack  ████████░░  Demo live — private package on request
 ReproBox                █████████░  Active development
 StudyAI                 ████████░░  In development
 AegisLab                █████░░░░░  Building
 Bug-free code           ░░░░░░░░░░  Research inconclusive
-```
-
----
-
-<div align="center">
-
-### Thanks for stopping by 👋
-
-**Building one project, one commit and one mysterious error at a time.**
-
-</div>
