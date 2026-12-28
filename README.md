@@ -45,6 +45,19 @@ I mainly learn by building projects, testing ideas and figuring things out when 
 ---
 
 ## 🚀 Featured projects
+### ⚖️ Multi-Country EU VAT & E-Invoicing RL Environment (Stealth / Commercial)
+
+A deterministic reinforcement learning environment and verifiable benchmark covering **430+ structured accountancy tasks** across **Italy (`FatturaPA / SDI`)**, **Germany (`XRechnung / UStG`)**, and the **UK (`MTD VAT`)**.
+
+- Strictly deterministic financial arithmetic (`Decimal`-only state & reward verification, zero floating-point drift)
+- Multi-step tool-use ledger simulation (`world.py`, `tools.py`, `scorer.py`, `validate.py`)
+- Covers domestic, intra-EU B2B reverse charge, non-EU import/export, and XML/ledger error recovery
+- Trained **Qwen 3.5 9B** from **~54% → 80%+** on a held-out evaluation split (`100` unseen templates)
+- Clean-room built under **MIT / Apache 2.0** open-weight provenance *(Demo repo & benchmark logs available on request)*
+
+`Python` `Gymnasium` `Reinforcement Learning` `GRPO` `Qwen 3.5` `Decimal` `XML`
+
+<br>
 
 ### 📦 [ReproBox — Flight Recorder for Software Bugs](https://github.com/Tayb0mar/ReproBox)
 
