@@ -52,7 +52,7 @@ A deterministic reinforcement learning environment and verifiable benchmark cove
 - Strictly deterministic financial arithmetic (`Decimal`-only state & reward verification, zero floating-point drift)
 - Multi-step tool-use ledger simulation (`world.py`, `tools.py`, `scorer.py`, `validate.py`)
 - Covers domestic, intra-EU B2B reverse charge, non-EU import/export, and XML/ledger error recovery
-- Trained **Qwen 3.5 9B** from **~54% → 80%+** on a held-out evaluation split (`100` unseen templates)
+- Trained **Qwen 3.5 9B** from **~X% → Y%+** on a held-out evaluation split (`100` unseen templates)
 - Clean-room built under **MIT / Apache 2.0** open-weight provenance *(Demo repo & benchmark logs available on request)*
 
 `Python` `Gymnasium` `Reinforcement Learning` `GRPO` `Qwen 3.5` `Decimal` `XML`
