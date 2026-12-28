@@ -10,13 +10,12 @@
 </div>
 
 ## 👋 About me
-
-I'm a **Business Information Systems student based in Italy**, interested in software development, artificial intelligence and electronics.
+I'm an **Artificial Intelligence student based in Austria**, interested in software development, artificial intelligence and electronics.
+I come from a strong Business Information Systems background.
 
 I mainly learn by building projects, testing ideas and figuring things out when they inevitably break.
 
-* 📦 Currently working on **[ReproBox](https://github.com/Tayb0mar/ReproBox)**, a black box flight recorder for software bugs
-* 🤖 Building **[StudyAI](https://github.com/Tayb0mar/StudyAiProject)**, a study assistant for notes, quizzes and revision
+* - ⚖️ Currently building **deterministic RL environments** for multi-country European VAT & e-invoicing (`IT / DE / UK`) and post-training open-weight LLMs
 * 🔌 Developing **[AegisLab](https://github.com/Tayb0mar/AegisLab)**, an Arduino environmental monitoring system
 * 🎯 Interested in **Computing, Data Science and Artificial Intelligence**
 * 🌍 Italian native with **C1 English**
